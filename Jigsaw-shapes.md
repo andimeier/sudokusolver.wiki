@@ -15,3 +15,5 @@ use `qsort()`
 compare function, safe:
 
     return (f > s) - (f < s); 
+
+Example for sorting based on structure keys: http://stackoverflow.com/questions/1787996/c-library-function-to-do-sort
