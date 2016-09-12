@@ -7,3 +7,11 @@ Strategy:
 * after reading the distinct chars, sort them alphabetically
 * store the sorted array of "shape objects" in the `parameters` structure
 * use it to generate the "names" of the shapes. The names of the shapes should directly reflect the chosen chars in the Sudoku input file (in the `shapes` section)
+
+## Sorting
+
+use `qsort()`
+
+compare function, safe:
+
+    return (f > s) - (f < s); 
