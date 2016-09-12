@@ -1,6 +1,4 @@
-# Jigsaw shapes 
-
-jigsaw shapes are defined inline in the Sudoku input file.
+Jigsaw shapes are defined inline in the Sudoku input file.
 
 The characterising character can be any digit, lowercase or uppercase letter. Case matters.
 
